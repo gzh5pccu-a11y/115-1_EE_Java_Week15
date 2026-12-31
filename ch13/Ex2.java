@@ -34,6 +34,6 @@ public class Ex2 {
 			System.out.println("它所佔的記憶體空間為" + f.length() + "Bytes");
 	} else
 		System.out.println("查無名為" + dir_file + "的資料夾(或檔案)!");		
-	  keyin.close();
+	    keyin.close();
 	}
 }
