@@ -23,7 +23,7 @@ public class Ex2 {
 		System.out.println(f.isHidden() ? "隱藏." : "可顯示.");
 		System.out.println("最後更新的時間: " + new Date(f.lastModified()));
 		if (f.isDirectory()) {			
-			System.out.println("它所包含的資料夾及檔案名稱如下:");
+			System.out.println("它所包含的資料夾及所有檔案名稱如下:");
 
 			//傳回資料夾dir_file所包含的檔案及資料夾(資料類型為String)
 			String[] container = f.list();
